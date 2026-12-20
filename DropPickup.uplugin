@@ -1,0 +1,10 @@
+{
+  "VersionName": "0.1.0",
+  "Version": 1,
+  "Category": "SKOTOS LAB",
+  "EnabledByDefault": true,
+  "FriendlyName": "DropPickup",
+  "CanContainContent": true,
+  "FileVersion": 3
+}
+
